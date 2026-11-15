@@ -5,6 +5,7 @@ This is my Public Portofolio, I have not permissions for the private projects.
 
 | Nombre | Creación | Última Actualización |
 | :--- | :---: | :---: |
+| [the-virtual-office](https://github.com/raulferreyra/the-virtual-office)<br><sub>Based on the virtual offices created by other users, I created my own.</sub> | 2026-11-14 | 2026-11-14 |
 | [rsident](https://github.com/raulferreyra/rsident)<br><sub>A new Ecommerce for Rsident</sub> | 2026-09-17 | 2026-10-27 |
 | [500-peru](https://github.com/raulferreyra/500-peru)<br><sub>500 Number Blocked</sub> | 2026-09-30 | 2026-10-01 |
 | [local-rsident](https://github.com/raulferreyra/local-rsident) | 2026-09-05 | 2026-09-07 |
