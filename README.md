@@ -5,6 +5,7 @@ This is my Public Portofolio, I have not permissions for the private projects.
 
 | Nombre | Creación | Última Actualización |
 | :--- | :---: | :---: |
+| [yape-ferreyra-raul](https://github.com/raulferreyra/yape-ferreyra-raul)<br><sub>Yape uses case</sub> | 2026-06-26 | 2026-12-25 |
 | [padcore-ios](https://github.com/raulferreyra/padcore-ios)<br><sub>A simple app for score in the Padel for IOS</sub> | 2026-12-19 | 2026-12-20 |
 | [Padcore](https://github.com/raulferreyra/Padcore)<br><sub>A simple app for score in the Padel </sub> | 2026-12-19 | 2026-12-19 |
 | [the-virtual-office](https://github.com/raulferreyra/the-virtual-office)<br><sub>Based on the virtual offices created by other users, I created my own.</sub> | 2026-11-14 | 2026-11-14 |
@@ -13,7 +14,6 @@ This is my Public Portofolio, I have not permissions for the private projects.
 | [local-rsident](https://github.com/raulferreyra/local-rsident) | 2026-09-05 | 2026-09-07 |
 | [master-wars](https://github.com/raulferreyra/master-wars)<br><sub>This is a RTS game for web browser, using Docker, Go and React.</sub> | 2026-08-31 | 2026-09-06 |
 | [rimworld_hay_wasted](https://github.com/raulferreyra/rimworld_hay_wasted)<br><sub>Este mod de RimWorld implementa un sistema de subproductos de cosecha. Cuando los colonos cosechan plantas, generan automáticamente **Heno (Hay)** como un byproducto basado en la eficiencia de la cosecha.</sub> | 2026-04-14 | 2026-06-28 |
-| [yape-ferreyra-raul](https://github.com/raulferreyra/yape-ferreyra-raul)<br><sub>Yape uses case</sub> | 2026-06-26 | 2026-06-27 |
 | [Picople](https://github.com/raulferreyra/Picople)<br><sub>Desktop App for group faces and things in a Gallery.</sub> | 2025-08-16 | 2026-06-10 |
 | [Kiubmedia](https://github.com/raulferreyra/Kiubmedia) | 2026-02-21 | 2026-02-27 |
 | [d-IA-na](https://github.com/raulferreyra/d-IA-na)<br><sub>I need a IA Assistant</sub> | 2025-07-28 | 2025-12-28 |
