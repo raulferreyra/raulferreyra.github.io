@@ -5,6 +5,7 @@ This is my Public Portofolio, I have not permissions for the private projects.
 
 | Nombre | Creación | Última Actualización |
 | :--- | :---: | :---: |
+| [BaskCore](https://github.com/raulferreyra/BaskCore)<br><sub>A Basket Score app</sub> | 2026-12-30 | 2026-12-30 |
 | [yape-ferreyra-raul](https://github.com/raulferreyra/yape-ferreyra-raul)<br><sub>Yape uses case</sub> | 2026-06-26 | 2026-12-25 |
 | [padcore-ios](https://github.com/raulferreyra/padcore-ios)<br><sub>A simple app for score in the Padel for IOS</sub> | 2026-12-19 | 2026-12-20 |
 | [Padcore](https://github.com/raulferreyra/Padcore)<br><sub>A simple app for score in the Padel </sub> | 2026-12-19 | 2026-12-19 |
